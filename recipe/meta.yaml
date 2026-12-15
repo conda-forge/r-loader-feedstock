@@ -3,14 +3,14 @@
 
 package:
   name: r-loader
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url: https://github.com/SantanderMetGroup/loadeR/archive/refs/tags/v{{ version }}.tar.gz
   sha256: 5230832170291353017a7a1b4a9e65a959ade5d49eb311f1794219b6384dfd58
 
 build:
-  number: 3
+  number: 4
   noarch: generic
   rpaths:
     - lib/R/lib/
